@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La magie de l’hiver en Allemagne</title>
+<meta name="claude:search" content="Site éducatif bilingue français et roumain sur les traditions d’hiver en Allemagne : Avent, Saint-Nicolas, calendrier de l’Avent, Silvester, vocabulaire et quiz. Ambiance de village de Noël de nuit avec neige animée. Ressemble à une exposition culturelle interactive.">
+<meta name="description" content="Un voyage au cœur des traditions, des saveurs et des fêtes hivernales allemandes.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#081426;--fg:#F5F7FA;--gold:#D4AF78;--red:#8B2635;--green:#173C32;--glass:rgba(245,247,250,.08);--line:rgba(212,175,120,.35);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme=day]{--bg:#F5F7FA;--fg:#081426;--glass:rgba(8,20,38,.06)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.65 Inter,system-ui,sans-serif;transition:background .6s,color .6s;overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(2rem,5vw,3.4rem)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#snow,#fw{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+#fw{z-index:60}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--gold);width:0;z-index:100}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:90;display:flex;gap:6px;align-items:center;padding:10px 16px;background:rgba(8,20,38,.55);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;color:#F5F7FA}
+nav a{color:inherit;text-decoration:none;padding:4px 10px;font-size:14px;opacity:.85}
+nav a:hover{color:var(--gold)}
+nav .sp{flex:1}
+.tb{background:none;border:1px solid var(--line);border-radius:20px;padding:3px 12px;font-size:13px}
+.tb[aria-pressed=true]{background:var(--gold);color:#081426}
+body.frost::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:55;box-shadow:inset 0 0 90px 20px rgba(220,240,255,.35)}
+section{position:relative;padding:110px max(20px,6vw);max-width:1200px;margin:auto}
+.wrap{max-width:none;padding:0}
+.in{max-width:1100px;margin:auto;padding:100px max(20px,6vw)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1s}.rv.v{opacity:1;transform:none}
+#hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(#081426,#0e2540 60%,#173C32);overflow:hidden;color:#F5F7FA;max-width:none;padding:0}
+#hero svg{position:absolute;inset:auto 0 0 0;width:100%;height:68%}
+#hero .tx{position:relative;z-index:3;padding:120px 20px 20vh}
+#hero h1{font-size:clamp(2.6rem,8vw,6.5rem);animation:up 2s both;text-shadow:0 0 40px rgba(212,175,120,.4)}
+#hero p{max-width:620px;margin:0 auto 28px;font-size:1.15rem;animation:up 2s .6s both}
+.btn{background:var(--gold);color:#081426;border:0;border-radius:30px;padding:12px 26px;font-weight:500;text-decoration:none;display:inline-block;margin:4px}
+.btn.o{background:none;color:inherit;border:1px solid var(--gold)}
+@keyframes up{from{opacity:0;transform:translateY(40px);filter:blur(8px)}}
+.sm{animation:sm 7s infinite ease-out;transform-origin:bottom}@keyframes sm{from{opacity:.7;transform:translateY(0) scale(.6)}to{opacity:0;transform:translateY(-70px) scale(2)}}
+.win{animation:fl 3s infinite alternate}@keyframes fl{50%{opacity:.7}}
+.lights{display:flex;justify-content:space-around;position:absolute;top:60px;left:0;right:0;z-index:4;pointer-events:none}
+.lights i{width:10px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 14px 4px var(--c);animation:fl 1.6s infinite alternate;animation-delay:var(--d)}
+.lights.off i{opacity:.1;box-shadow:none}
+.flag{position:absolute;top:84px;right:20px;width:34px;height:22px;background:linear-gradient(#000 33%,#c00 33% 66%,#fc0 66%);z-index:4;border-radius:2px;opacity:.9}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:24px;backdrop-filter:blur(10px)}
+.lead{font-family:'Playfair Display',serif;font-size:clamp(1.3rem,2.6vw,1.9rem);max-width:820px;line-height:1.5}
+.hl{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hl button{background:var(--glass);border:1px solid var(--line);border-radius:30px;padding:10px 20px}
+.hl button:hover,.hl button.on{background:var(--gold);color:#081426}
+#cd{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--gold);margin-top:24px}
+.tl{border-left:2px solid var(--gold);margin:30px 0 0 8px;padding-left:0}
+.tl button{display:block;width:100%;text-align:left;background:none;border:0;padding:12px 0 12px 28px;position:relative;opacity:.8}
+.tl button::before{content:"";position:absolute;left:-7px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
+.tl button.on{opacity:1;color:var(--gold)}.tl button.on::before{background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.tl b{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:500}
+#pn{margin-top:18px;min-height:150px;animation:up .6s}
+.de{color:var(--gold);font-style:italic;font-family:'Playfair Display',serif;font-size:1.3rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+#wr{width:100%;max-width:380px;display:block;margin:auto}
+.cd{cursor:pointer}.fl{display:none;transform-origin:center bottom;animation:fk .25s infinite alternate}.lit .fl{display:block}
+@keyframes fk{from{transform:scale(1,1)}to{transform:scale(.88,1.1) rotate(2deg)}}
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px;margin-top:30px}
+.door{perspective:600px;height:110px;cursor:pointer;border:0;background:none;padding:0}
+.door .f{position:absolute;inset:0;border-radius:10px;transition:transform .8s;transform-origin:left;backface-visibility:hidden;display:flex;align-items:center;justify-content:center;font:500 2rem 'Playfair Display',serif;background:linear-gradient(135deg,var(--red),#5c1520);color:var(--gold);border:1px solid var(--gold);z-index:2}
+.door{position:relative}.door.o .f{transform:rotateY(-120deg)}
+.door .b{position:absolute;inset:0;border-radius:10px;background:var(--glass);border:1px solid var(--line);padding:8px;font-size:12px;line-height:1.3;overflow:auto;text-align:left}
+#boot{background:none;border:0;display:block;margin:20px auto;font-size:0}
+#gifts{height:90px;text-align:center;font-size:2rem;display:flex;gap:10px;justify-content:center}
+#gifts span{animation:pop .7s both}@keyframes pop{from{transform:translateY(60px) scale(0);opacity:0}}
+.sky{background:linear-gradient(#02050d,#0b1d3a);color:#F5F7FA;border-radius:0}
+.big{width:100%;min-height:260px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold);padding:20px}
+.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;margin-top:24px}
+.card{height:130px;perspective:700px;border:0;background:none;padding:0}
+.card div{position:absolute;inset:0;backface-visibility:hidden;transition:transform .7s;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--glass);padding:8px}
+.card{position:relative}.card .bk{transform:rotateY(180deg);background:var(--green);color:#F5F7FA}.card.f .bk{transform:none}.card.f .fr{transform:rotateY(-180deg)}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;background:var(--glass);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.opt:hover:not(:disabled){border-color:var(--gold)}.opt.ok{background:#1e5a3a;color:#fff}.opt.no{background:var(--red);color:#fff}
+.pg{height:6px;background:var(--glass);border-radius:3px;margin-bottom:18px}.pg i{display:block;height:100%;background:var(--gold);border-radius:3px;transition:width .6s}
+footer{background:linear-gradient(#0e2540,#081426);color:#F5F7FA;text-align:center;padding:90px 20px 60px}
+footer svg{width:100%;max-width:700px}
+a{color:var(--gold)}
+#top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:90;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#081426;border:0;opacity:0;transform:translateY(20px);transition:.4s}#top.s{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<canvas id="snow"></canvas><canvas id="fw"></canvas><div id="bar"></div>
+<nav aria-label="Navigation">
+<a href="#hero" data-t="Accueil|Acasă">Accueil</a><a href="#temps" data-t="Calendrier|Calendar">Calendrier</a><a href="#avent" data-t="L’Avent|Adventul">L’Avent</a><a href="#nicolas" data-t="Saint-Nicolas|Sfântul Nicolae">Saint-Nicolas</a><a href="#silvester" data-t="Silvester|Silvester">Silvester</a><a href="#vocab" data-t="Vocabulaire|Vocabular">Vocabulaire</a><a href="#quiz" data-t="Quiz|Test">Quiz</a><a href="#sources" data-t="Sources|Surse">Sources</a>
+<span class="sp"></span>
+<button class="tb" id="bsn" aria-pressed="true" data-t="Neige|Zăpadă">Neige</button>
+<input type="range" id="ri" min="20" max="250" value="110" title="Intensité|Intensitate" aria-label="Intensité de la neige" style="width:70px">
+<button class="tb" id="bfr" aria-pressed="false" data-t="Givre|Îngheț">Givre</button>
+<button class="tb" id="bth" aria-pressed="false" data-t="Jour|Zi">Jour</button>
+<button class="tb" id="lf" aria-pressed="true">FR</button><button class="tb" id="lr" aria-pressed="false">RO</button>
+</nav>
+
+<header id="hero">
+<div class="flag" title="Deutschland"></div>
+<div class="lights" id="lt"></div>
+<svg viewBox="0 0 1200 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><g id="h"><rect x="0" y="40" width="110" height="80" fill="#e9eef5"/><path d="M-10 42 L55 -10 L120 42Z" fill="#f5f7fa"/><path d="M0 40H110M0 80H110M55 40V120M0 120L55 80L110 120" stroke="#3a2a1d" stroke-width="5" fill="none"/><rect class="win" x="15" y="52" width="22" height="22" fill="#ffc86a"/><rect class="win" x="73" y="52" width="22" height="22" fill="#ffc86a" style="animation-delay:1s"/><rect x="45" y="88" width="20" height="32" fill="#5a3a22"/><rect x="82" y="5" width="14" height="30" fill="#5c4a3e"/></g>
+<g id="t"><path d="M0 0L30 70H-30ZM0 40L40 120H-40ZM0 90L50 170H-50Z" fill="#173C32"/><path d="M0 0L30 70H-30ZM0 40L40 120H-40Z" fill="#fff" opacity=".25"/><circle cx="-14" cy="60" r="4" fill="#ffc86a"/><circle cx="16" cy="100" r="4" fill="#ff6a6a"/><circle cx="-18" cy="130" r="4" fill="#ffc86a"/></g></defs>
+<path d="M0 330L150 150L260 260L420 90L560 270L720 130L880 290L1020 160L1200 300V500H0Z" fill="#16304f"/><path d="M420 90L380 150L420 135L450 160ZM720 130L690 170L720 160L750 180ZM150 150L120 190L150 180L175 195Z" fill="#dfe8f3"/>
+<rect y="400" width="1200" height="100" fill="#f5f7fa"/>
+<use href="#h" x="80" y="290"/><use href="#h" x="330" y="310" transform="scale(1.1)"/><use href="#h" x="680" y="285"/><use href="#h" x="920" y="300"/>
+<use href="#t" x="270" y="270"/><use href="#t" x="590" y="260"/><use href="#t" x="1100" y="270"/>
+<g fill="#cfd8e3"><circle class="sm" cx="176" cy="285" r="9"/><circle class="sm" cx="776" cy="280" r="9" style="animation-delay:3s"/><circle class="sm" cx="1016" cy="295" r="9" style="animation-delay:1.5s"/></g>
+<rect y="430" width="1200" height="70" fill="#e4eaf2"/>
+</svg>
+<div class="tx"><h1>La magie de l’hiver en Allemagne</h1>
+<p data-t="Un voyage au cœur des traditions, des saveurs et des fêtes hivernales allemandes.|O călătorie în inima tradițiilor, a gusturilor și a sărbătorilor de iarnă din Germania.">Un voyage au cœur des traditions, des saveurs et des fêtes hivernales allemandes.</p>
+<a class="btn" href="#intro" data-t="Découvrir les traditions|Descoperă tradițiile">Découvrir les traditions</a>
+<button class="btn o" id="lbt" aria-pressed="true" data-t="Lumières de Noël|Luminițe de Crăciun">Lumières de Noël</button></div>
+</header>
+
+<section id="intro" class="rv"><h2 data-t="L’hiver en Allemagne|Iarna în Germania">L’hiver en Allemagne</h2>
+<p class="lead" data-t="En Allemagne, l’hiver est une période riche en traditions. Les villes s’illuminent, les marchés de Noël ouvrent leurs portes et les familles se réunissent pour célébrer les fêtes. De l’Avent au Nouvel An, chaque tradition raconte une partie de l’histoire et de la culture allemandes.|În Germania, iarna este o perioadă bogată în tradiții. Orașele se luminează, târgurile de Crăciun își deschid porțile, iar familiile se adună pentru sărbători. De la Advent până la Anul Nou, fiecare tradiție spune o parte din istoria și cultura germană.">En Allemagne, l’hiver est une période riche en traditions. Les villes s’illuminent, les marchés de Noël ouvrent leurs portes et les familles se réunissent pour célébrer les fêtes. De l’Avent au Nouvel An, chaque tradition raconte une partie de l’histoire et de la culture allemandes.</p>
+<div class="hl" id="hl"></div><div class="glass" id="hp" style="margin-top:16px"></div>
+<div id="cd"></div></section>
+
+<section id="temps" class="rv"><h2 data-t="Le calendrier de l’hiver|Calendarul iernii">Le calendrier de l’hiver</h2>
+<label><span data-t="Année|An">Année</span> <input id="yr" type="number" min="2000" max="2100" style="width:90px;padding:4px;border-radius:8px"></label>
+<div class="tl" id="tl"></div><div class="glass" id="pn"></div></section>
+
+<section id="avent" class="rv"><div class="two"><div>
+<h2>Adventszeit</h2><p class="de">Adventskranz</p>
+<p data-t="La couronne de l’Avent porte quatre bougies. On en allume une de plus chaque dimanche de l’Avent. Cliquez sur les bougies.|Coroana Adventului are patru lumânări. În fiecare duminică de Advent se aprinde încă una. Apăsați pe lumânări.">La couronne de l’Avent porte quatre bougies. On en allume une de plus chaque dimanche de l’Avent. Cliquez sur les bougies.</p>
+<div class="glass" id="wi" style="min-height:110px"></div></div>
+<svg id="wr" viewBox="0 0 300 300" role="img" aria-label="Couronne de l’Avent"><ellipse cx="150" cy="215" rx="125" ry="50" fill="none" stroke="#173C32" stroke-width="34"/><ellipse cx="150" cy="215" rx="125" ry="50" fill="none" stroke="#2c6a4f" stroke-width="12" stroke-dasharray="6 8"/>
+<g id="cs"></g></svg></div>
+<h3 style="margin-top:60px">Adventskalender</h3><p data-t="Ouvrez les 24 portes, dans l’ordre que vous voulez.|Deschideți cele 24 de ușițe, în ordinea dorită.">Ouvrez les 24 portes, dans l’ordre que vous voulez.</p><div class="cal" id="cal"></div></section>
+
+<section id="nicolas" class="rv"><h2>Nikolaustag</h2>
+<div class="two"><div><p data-t="Le 5 décembre au soir, les enfants nettoient leurs bottes et les posent devant la porte. Le 6 décembre au matin, ils y trouvent des sucreries et des petits cadeaux. Saint Nicolas était un évêque du IVe siècle. Le Nikolaus est différent du Weihnachtsmann, qui apporte les cadeaux à Noël. Dans certaines régions, il est accompagné de Knecht Ruprecht ou du Krampus : ce n’est pas une tradition de toute l’Allemagne.|În seara de 5 decembrie, copiii își curăță ghetele și le pun în fața ușii. Dimineața de 6 decembrie găsesc în ele dulciuri și cadouri mici. Sfântul Nicolae a fost un episcop din secolul al IV-lea. Nikolaus este diferit de Weihnachtsmann, care aduce cadourile de Crăciun. În unele regiuni îl însoțesc Knecht Ruprecht sau Krampus: nu este o tradiție a întregii Germanii.">…</p></div>
+<div><button id="boot" aria-label="Botte de Saint-Nicolas"><svg width="150" height="170" viewBox="0 0 150 170"><path d="M40 10H80V90L130 120Q140 160 110 160H40Q30 160 30 140Z" fill="#8B2635" stroke="#D4AF78" stroke-width="4"/><rect x="36" y="6" width="50" height="20" rx="6" fill="#F5F7FA"/></svg></button><div id="gifts"></div></div></div></section>
+
+<div class="sky" id="silvester"><div class="in rv"><h2 data-t="Le Nouvel An — Silvester|Anul Nou — Silvester">Silvester</h2>
+<p data-t="Le 31 décembre, on dit « Guten Rutsch ! » puis « Frohes neues Jahr ! ». Beaucoup d’Allemands regardent « Dinner for One », un sketch britannique. On mange aussi une raclette ou une fondue. Les porte-bonheur sont le trèfle, le fer à cheval et le petit cochon. À minuit, il y a des feux d’artifice, mais certaines villes les limitent à cause de la sécurité et de l’environnement.|Pe 31 decembrie se spune „Guten Rutsch!” apoi „Frohes neues Jahr!”. Mulți germani se uită la „Dinner for One”, o scenetă britanică. Se mănâncă și raclette sau fondue. Norocul îl aduc trifoiul, potcoava și purcelușul. La miezul nopții sunt artificii, dar unele orașe le limitează din motive de siguranță și mediu.">…</p>
+<h3>Wachsgießen</h3><div class="glass big" id="wx" data-t="Appuyez sur le bouton pour verser la cire.|Apăsați butonul pentru a turna ceara.">Appuyez sur le bouton pour verser la cire.</div>
+<p><small data-t="Folklore traditionnel, pas une vraie prédiction !|Folclor tradițional, nu o adevărată prevestire!">Folklore traditionnel, pas une vraie prédiction !</small></p>
+<button class="btn" id="wb" data-t="Verser la cire|Toarnă ceara">Verser la cire</button><button class="btn o" id="fb" data-t="Feu d’artifice|Artificii">Feu d’artifice</button></div></div>
+
+<section id="vocab" class="rv"><h2 data-t="Vocabulaire allemand–français–roumain|Vocabular german–francez–român">Vocabulaire</h2><p data-t="Cliquez sur une carte pour la retourner, puis écoutez le mot allemand.|Apăsați pe o carte pentru a o întoarce, apoi ascultați cuvântul german.">Cliquez sur une carte.</p><div class="vg" id="vg"></div></section>
+
+<section id="quiz" class="rv"><h2 data-t="Le quiz|Testul">Le quiz</h2><div class="glass" id="qz"></div></section>
+
+<section id="sources" class="rv"><h2 data-t="Sources et références|Surse și referințe">Sources et références</h2>
+<p data-t="Résumés écrits avec mes propres mots à partir de ces pages :|Rezumate scrise cu cuvintele mele pe baza acestor pagini:">Résumés écrits avec mes propres mots à partir de ces pages :</p>
+<ul><li><a href="https://www.germany.travel/en/cities-culture/romantic-advent.html">Germany Travel — Advent</a></li><li><a href="https://www.germany.travel/en/cities-culture/christmas.html">Germany Travel — Christmas</a></li><li><a href="https://www.germany.travel/en/inspiring-germany/regional-traditions.html">Germany Travel — Regional traditions</a></li><li><a href="https://www.goethe.de/ins/ph/de/kul/mag/20452116.html">Goethe-Institut — Weihnachtsbräuche</a></li><li><a href="https://www.deutschland.de/en/topic/life/how-germany-celebrates-christmas">Deutschland.de — Christmas</a></li><li><a href="https://www.deutschland.de/en/topic/life/german-holidays-explained-silvester">Deutschland.de — Silvester</a></li><li><a href="https://www.deutschland.de/en/topic/life/eating-christmas-three-traditional-german-dishes-for-december">Deutschland.de — Festive food</a></li></ul></section>
+
+<footer><svg viewBox="0 0 700 120" aria-hidden="true"><rect y="95" width="700" height="25" fill="#e4eaf2"/><g id="fh"></g></svg>
+<p class="lead" style="margin:20px auto" data-t="Les traditions hivernales allemandes montrent l’importance de la famille, du partage et du patrimoine culturel. Chaque fête, chaque chanson et chaque spécialité contribue à la magie de l’hiver en Allemagne.|Tradițiile de iarnă germane arată importanța familiei, a împărțirii și a patrimoniului cultural. Fiecare sărbătoare, fiecare cântec și fiecare specialitate contribuie la magia iernii în Germania.">…</p>
+<h3 data-t="Merci pour votre attention et joyeuses fêtes !|Vă mulțumesc pentru atenție și sărbători fericite!">Merci pour votre attention et joyeuses fêtes !</h3>
+<p>La magie de l’hiver en Allemagne<br><span data-t="Projet de langue française|Proiect de limba franceză">Projet de langue française</span><br><span data-t="Réalisé par Ologeanu Stefan, Grigore David, Cojocaru Flavius, Sandu Marian|Realizat de Ologeanu Stefan, Grigore David, Cojocaru Flavius, Sandu Marian">Réalisé par Ologeanu Stefan, Grigore David, Cojocaru Flavius, Sandu Marian</span><br><span data-t="Classe de première (XIe)|Clasa a XI-a">Classe de première (XIe)</span><br>Colegiul Național « Alexandru Odobescu »</p></footer>
+<button id="top" aria-label="Haut de page">↑</button>
+
+<script>
+const $=s=>document.querySelector(s);let L=0;try{L=localStorage.getItem('lg')==='ro'?1:0}catch(e){}
+const T=s=>s.split('|')[L];
+const lit=[0,0,0,0];
+const HL=[["Les traditions|Tradițiile","L’Avent, la Saint-Nicolas, les Sternsinger : chaque région garde ses coutumes.|Advent, Sfântul Nicolae, Sternsinger: fiecare regiune își păstrează obiceiurile."],["La gastronomie|Gastronomia","Christstollen, Lebkuchen, Zimtsterne et Kinderpunsch réchauffent l’hiver.|Christstollen, Lebkuchen, Zimtsterne și Kinderpunsch încălzesc iarna."],["Les fêtes|Sărbătorile","Du Heiligabend à Silvester, on se réunit en famille.|De la Heiligabend la Silvester, familia se adună."]];
+const EV=[["4 dimanches avant Noël|4 duminici înainte de Crăciun","L’Avent|Adventul","Adventszeit","Le temps d’attente avant Noël. On allume une bougie chaque dimanche.|Timpul de așteptare dinaintea Crăciunului. În fiecare duminică se aprinde o lumânare."],["1er décembre|1 decembrie","Le calendrier de l’Avent|Calendarul Advent","Adventskalender","24 petites portes à ouvrir, une par jour, jusqu’au 24.|24 de ușițe de deschis, una pe zi, până pe 24."],["4 décembre|4 decembrie","La Sainte-Barbe|Sfânta Barbara","Barbaratag","Surtout dans le sud, on coupe des branches d’arbres fruitiers. Si elles fleurissent à Noël, c’est bon signe.|Mai ales în sud se taie crenguțe de pomi fructiferi. Dacă înfloresc de Crăciun, e semn bun."],["6 décembre|6 decembrie","La Saint-Nicolas|Sfântul Nicolae","Nikolaustag","Les enfants trouvent des sucreries dans leurs bottes.|Copiii găsesc dulciuri în ghete."],["24 décembre|24 decembrie","Le réveillon de Noël|Ajunul Crăciunului","Heiligabend","Pour beaucoup de familles, c’est le moment de la Bescherung : on ouvre les cadeaux.|Pentru multe familii este momentul Bescherung: se deschid cadourile."],["25–26 décembre|25–26 decembrie","Noël|Crăciunul","Weihnachten","Deux jours fériés, souvent passés en famille.|Două zile libere, adesea petrecute în familie."],["31 décembre|31 decembrie","La Saint-Sylvestre|Sfântul Silvestru","Silvester","Soirée entre amis ou en famille, avec des feux d’artifice à minuit.|Seară cu prieteni sau familie, cu artificii la miezul nopții."],["1er janvier|1 ianuarie","Le Nouvel An|Anul Nou","Neujahr","On se souhaite « Frohes neues Jahr ! ».|Ne urăm „Frohes neues Jahr!”."],["6 janvier|6 ianuarie","L’Épiphanie|Boboteaza","Heilige Drei Könige","Les Sternsinger, enfants habillés en Rois mages, chantent, bénissent les maisons et collectent des dons.|Sternsinger, copii îmbrăcați în Magi, cântă, binecuvântează casele și strâng donații."]];
+const CAL=["Adventskalender : 24 portes, une par jour.|Adventskalender: 24 de ușițe, câte una pe zi.","Mot : Kerze = bougie.|Cuvânt: Kerze = lumânare.","Christstollen : gâteau aux fruits secs et au sucre glace.|Christstollen: cozonac cu fructe uscate și zahăr pudră.","4 déc. : Barbaratag, branches de cerisier à la maison.|4 dec.: Barbaratag, crenguțe de cireș în casă.","Mot : Schnee = neige.|Cuvânt: Schnee = zăpadă.","6 déc. : Nikolaustag, cadeaux dans les bottes.|6 dec.: Nikolaustag, cadouri în ghete.","Lebkuchen : pain d’épices allemand.|Lebkuchen: turtă dulce germană.","Mot : Stern = étoile.|Cuvânt: Stern = stea.","Le Striezelmarkt de Dresde est documenté depuis 1434.|Striezelmarkt din Dresda este atestat din 1434.","Weihnachtsbaum : le sapin décoré de Noël.|Weihnachtsbaum: bradul împodobit de Crăciun.","Zimtsterne : biscuits étoilés à la cannelle.|Zimtsterne: biscuiți în formă de stea, cu scorțișoară.","Spekulatius : biscuits épicés de l’hiver.|Spekulatius: biscuiți condimentați de iarnă.","Nussknacker : le casse-noisettes en bois.|Nussknacker: spărgătorul de nuci din lemn.","Räuchermännchen : figurine en bois qui fait de la fumée d’encens.|Räuchermännchen: figurină din lemn care scoate fum de tămâie.","Le Christkindlesmarkt est le marché de Nuremberg.|Christkindlesmarkt este târgul din Nürnberg.","Mot : Geschenk = cadeau.|Cuvânt: Geschenk = cadou.","Gebrannte Mandeln : amandes caramélisées.|Gebrannte Mandeln: migdale caramelizate.","Kinderpunsch : boisson chaude sans alcool.|Kinderpunsch: băutură caldă fără alcool.","Weihnachtspyramide : pyramide de Noël en bois qui tourne.|Weihnachtspyramide: piramidă de Crăciun din lemn, care se rotește.","« Stille Nacht » est née en Autriche en 1818.|„Stille Nacht” s-a născut în Austria, în 1818.","Vanillekipferl : biscuits en croissant à la vanille.|Vanillekipferl: biscuiți în formă de semilună, cu vanilie.","Heiligabend : le 24 décembre.|Heiligabend: 24 decembrie.","Mot : Weihnachtsmarkt = marché de Noël.|Cuvânt: Weihnachtsmarkt = târg de Crăciun.","Frohe Weihnachten ! = Joyeux Noël !|Frohe Weihnachten! = Crăciun fericit!"];
+const CND=["Première bougie : l’espoir. Elle est allumée au premier dimanche.|Prima lumânare: speranța. Se aprinde în prima duminică.","Deuxième bougie : on est plus proche de Noël.|A doua lumânare: ne apropiem de Crăciun.","Troisième bougie : la lumière grandit.|A treia lumânare: lumina crește.","Quatrième bougie : Noël arrive ! Il y a quatre bougies en tout.|A patra lumânare: vine Crăciunul! Sunt patru lumânări în total."];
+const WAX=["Un cœur : l’amour arrive !|O inimă: vine dragostea!","Une étoile : la chance brille.|O stea: norocul strălucește.","Un bateau : un beau voyage.|O barcă: o călătorie frumoasă.","Un arbre : un projet va grandir.|Un copac: un proiect va crește.","Un poisson : une surprise arrive.|Un pește: vine o surpriză.","Une montagne : il faudra être patient.|Un munte: va trebui răbdare."];
+const VOC=[["Weihnachten","Noël","Crăciun"],["Schnee","Neige","Zăpadă"],["Winter","Hiver","Iarnă"],["Geschenk","Cadeau","Cadou"],["Weihnachtsbaum","Sapin de Noël","Brad de Crăciun"],["Kerze","Bougie","Lumânare"],["Schneemann","Bonhomme de neige","Om de zăpadă"],["Stern","Étoile","Stea"],["Weihnachtsmarkt","Marché de Noël","Târg de Crăciun"],["Neujahr","Nouvel An","Anul Nou"],["Plätzchen","Biscuit","Biscuit"],["Lichter","Lumières","Luminițe"]];
+const Q=[["Combien de bougies y a-t-il sur une couronne de l’Avent ?|Câte lumânări are o coroană de Advent?",["2|2","3|3","4|4","5|5"],2,"Il y a quatre bougies, une par dimanche de l’Avent.|Sunt patru lumânări, câte una pentru fiecare duminică de Advent."],["Quand célèbre-t-on la Saint-Nicolas ?|Când se sărbătorește Sfântul Nicolae?",["6 décembre|6 decembrie","24 décembre|24 decembrie","1er janvier|1 ianuarie"],0,"C’est le 6 décembre.|Este pe 6 decembrie."],["Dans quelle ville se trouve le Striezelmarkt ?|În ce oraș se află Striezelmarkt?",["Cologne|Köln","Dresde|Dresda","Munich|München"],1,"Il se trouve à Dresde, et il est documenté depuis 1434.|Se află în Dresda și este atestat din 1434."],["Qu’est-ce que le Christstollen ?|Ce este Christstollen?",["Un gâteau aux fruits secs|Un cozonac cu fructe uscate","Une boisson chaude|O băutură caldă","Une chanson|Un cântec"],0,"C’est un gâteau de fête avec des fruits secs et du sucre glace.|Este un cozonac de sărbătoare cu fructe uscate și zahăr pudră."],["Que font les enfants le soir du 5 décembre ?|Ce fac copiii în seara de 5 decembrie?",["Ils nettoient leurs bottes|Își curăță ghetele","Ils décorent le sapin|Împodobesc bradul","Ils vont au marché|Merg la târg"],0,"Ils nettoient leurs bottes et les posent devant la porte.|Își curăță ghetele și le pun în fața ușii."],["Comment appelle-t-on le réveillon du Nouvel An en allemand ?|Cum se numește în germană Revelionul?",["Heiligabend|Heiligabend","Silvester|Silvester","Adventszeit|Adventszeit"],1,"On dit Silvester, le 31 décembre.|Se spune Silvester, pe 31 decembrie."],["Qui sont les Sternsinger ?|Cine sunt Sternsinger?",["Des enfants habillés en Rois mages|Copii îmbrăcați în Magi","Des mineurs|Mineri","Des boulangers|Brutari"],0,"Ils chantent, bénissent les maisons et collectent des dons.|Cântă, binecuvântează casele și strâng donații."],["Dans quel pays est née « Stille Nacht » ?|În ce țară s-a născut „Stille Nacht”?",["Allemagne|Germania","Autriche|Austria","Suisse|Elveția"],1,"Elle est née en Autriche, en 1818.|S-a născut în Austria, în 1818."]];
+let yr=new Date().getFullYear(),sel=0,hp=0,qi=0,sc=0,done=0;
+function adv(y){let d=new Date(y,11,24);while(d.getDay())d.setDate(d.getDate()-1);return[3,2,1,0].map(k=>{let e=new Date(d);e.setDate(d.getDate()-7*k);return e})}
+const fmt=d=>d.toLocaleDateString(L?'ro-RO':'fr-FR',{day:'numeric',month:'long'});
+function tl(){$('#tl').innerHTML=EV.map((e,i)=>`<button data-i="${i}" class="${i==sel?'on':''}"><b>${T(e[1])}</b><br><small>${i?T(e[0]):adv(yr).map(fmt).join(' · ')}</small></button>`).join('');
+const e=EV[sel];$('#pn').innerHTML=`<p class="de">${e[2]}</p><p>${T(e[3])}</p>`+(sel?'':`<p><small>${adv(yr).map(fmt).join(', ')} (${yr})</small></p>`)}
+function hl(){$('#hl').innerHTML=HL.map((h,i)=>`<button class="${i==hp?'on':''}" data-i="${i}">${T(h[0])}</button>`).join('');$('#hp').textContent=T(HL[hp][1])}
+function wr(){$('#cs').innerHTML=[0,1,2,3].map(i=>{let x=65+i*57,y=[200,175,175,200][i];return`<g class="cd ${lit[i]?'lit':''}" data-i="${i}" tabindex="0" role="button" aria-label="${i+1}"><rect x="${x-9}" y="${y-60}" width="18" height="70" rx="3" fill="#F5F7FA"/><g class="fl"><ellipse cx="${x}" cy="${y-74}" rx="8" ry="15" fill="#ffb347"/><ellipse cx="${x}" cy="${y-71}" rx="4" ry="9" fill="#fff3b0"/></g></g>`}).join('');const k=lit.lastIndexOf(1);$('#wi').textContent=k<0?T("Aucune bougie n’est allumée.|Nicio lumânare nu este aprinsă."):T(CND[k])}
+function cal(){const o=[...document.querySelectorAll('.door.o')].map(d=>d.dataset.i);$('#cal').innerHTML=CAL.map((c,i)=>`<button class="door ${o.includes(''+i)?'o':''}" data-i="${i}"><span class="b">${T(c)}</span><span class="f">${i+1}</span></button>`).join('')}
+function voc(){const f=[...document.querySelectorAll('.card.f')].map(d=>d.dataset.i);$('#vg').innerHTML=VOC.map((v,i)=>`<button class="card ${f.includes(''+i)?'f':''}" data-i="${i}"><div class="fr"><b style="font-size:1.2rem">${v[0]}</b></div><div class="bk"><span>${L?v[2]:v[1]}</span><small style="margin-top:6px"><span data-s="${i}" style="text-decoration:underline">♪ Hören</span></small></div></button>`).join('')}
+function qz(){const q=Q[qi];if(!q){const p=sc/Q.length;$('#qz').innerHTML=`<h3>${sc} / ${Q.length}</h3><p>${T(p>.85?"Excellent ! Vous êtes un expert de l’hiver allemand.|Excelent! Sunteți un expert al iernii germane.":p>.5?"Bravo ! Encore un petit effort.|Bravo! Încă un mic efort.":"Relisez le site et réessayez !|Recitiți site-ul și încercați din nou!")}</p><button class="btn" id="rs">${T("Recommencer|Reîncepe")}</button>`;if(p>.85)boom();return}
+$('#qz').innerHTML=`<div class="pg"><i style="width:${qi/Q.length*100}%"></i></div><small>${qi+1} / ${Q.length}</small><h3>${T(q[0])}</h3>`+q[1].map((o,i)=>`<button class="opt" data-i="${i}">${T(o)}</button>`).join('')+'<p id="ex"></p>'}
+function render(){document.documentElement.lang=L?'ro':'fr';document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T(e.dataset.t));$('#lf').setAttribute('aria-pressed',!L);$('#lr').setAttribute('aria-pressed',!!L);$('#hl')&&hl();tl();wr();cal();voc();qz();cdn();$('#wx').dataset.k&&($('#wx').textContent=T(WAX[+$('#wx').dataset.k]))}
+function cdn(){let n=new Date(),c=new Date(n.getFullYear(),11,25);if(n>new Date(n.getFullYear(),11,26))c.setFullYear(c.getFullYear()+1);const d=Math.ceil((c-n)/864e5);$('#cd').textContent=L?`Până la Crăciun: ${d} zile`:`Avant Noël : ${d} jour${d>1?'s':''}`}
+document.addEventListener('click',e=>{const t=e.target,g=s=>t.closest(s);
+if(g('#hl button')){hp=+g('#hl button').dataset.i;hl()}
+else if(g('#tl button')){sel=+g('#tl button').dataset.i;tl()}
+else if(g('.cd')){const i=+g('.cd').dataset.i;lit[i]=lit[i]?0:1;wr()}
+else if(g('.door')){g('.door').classList.add('o')}
+else if(t.dataset.s){const w=VOC[+t.dataset.s][0];if(speechSynthesis){const u=new SpeechSynthesisUtterance(w);u.lang='de-DE';speechSynthesis.speak(u)}e.stopPropagation()}
+else if(g('.card')){g('.card').classList.toggle('f')}
+else if(g('.opt')&&!$('#qz').dataset.a){const b=g('.opt'),q=Q[qi],i=+b.dataset.i;$('#qz').dataset.a=1;const ok=i==q[2];if(ok)sc++;document.querySelectorAll('.opt').forEach((o,k)=>{o.disabled=true;if(k==q[2])o.classList.add('ok');else if(o==b)o.classList.add('no')});$('#ex').innerHTML=`<b>${T(ok?"Bravo !|Bravo!":"Pas tout à fait.|Nu chiar.")}</b> ${T(q[3])}<br><button class="btn" id="nx">${T("Suivant|Următorul")}</button>`}
+else if(g('#nx')){qi++;delete $('#qz').dataset.a;qz()}
+else if(g('#rs')){qi=0;sc=0;qz()}});
+$('#boot').onclick=()=>{$('#gifts').innerHTML=['🍬','🍊','🌰','🎁','🍫'].map((s,i)=>`<span style="animation-delay:${i*.15}s">${s}</span>`).join('')};
+$('#wb').onclick=()=>{const k=Math.floor(Math.random()*WAX.length);$('#wx').dataset.k=k;$('#wx').textContent=T(WAX[k])};
+$('#lf').onclick=()=>{L=0;try{localStorage.setItem('lg','fr')}catch(e){}render()};
+$('#lr').onclick=()=>{L=1;try{localStorage.setItem('lg','ro')}catch(e){}render()};
+$('#yr').value=yr;$('#yr').oninput=e=>{yr=+e.target.value||yr;tl()};
+$('#bth').onclick=e=>{const d=document.documentElement.dataset.theme!=='day';document.documentElement.dataset.theme=d?'day':'';e.target.setAttribute('aria-pressed',d)};
+$('#bfr').onclick=e=>{const o=document.body.classList.toggle('frost');e.target.setAttribute('aria-pressed',o)};
+$('#lbt').onclick=e=>{const o=$('#lt').classList.toggle('off');e.target.setAttribute('aria-pressed',!o)};
+$('#lt').innerHTML=Array.from({length:28},(_, i)=>`<i style="--c:${['#ffc86a','#ff6a6a','#8be28b','#fff'][i%4]};--d:${(i%7)*.25}s"></i>`).join('');
+$('#fh').innerHTML=[40,180,330,500,610].map(x=>`<use href="#h" transform="translate(${x},35) scale(.55)"/>`).join('');
+/* neige */
+const cv=$('#snow'),cx=cv.getContext('2d');let on=true,fl=[],N=110,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function rs(){cv.width=innerWidth;cv.height=innerHeight;fw.width=innerWidth;fw.height=innerHeight}
+const fw=$('#fw'),fx=fw.getContext('2d');rs();addEventListener('resize',rs);
+function mk(){const m=innerWidth<700?.5:1,n=Math.floor(N*m*(rm?.3:1));while(fl.length<n){const z=Math.random();fl.push({x:Math.random()*cv.width,y:Math.random()*cv.height,r:.8+z*3,v:.4+z*1.6,w:Math.random()*6})}fl.length=n}
+$('#ri').oninput=e=>{N=+e.target.value;mk()};
+$('#bsn').onclick=e=>{on=!on;e.target.setAttribute('aria-pressed',on);cv.style.display=on?'':'none'};
+mk();let ps=[];
+(function loop(t){requestAnimationFrame(loop);if(on){cx.clearRect(0,0,cv.width,cv.height);cx.fillStyle=document.documentElement.dataset.theme==='day'?'rgba(150,180,220,.8)':'rgba(255,255,255,.85)';for(const f of fl){f.y+=f.v;f.x+=Math.sin(t/1200+f.w)*.5;if(f.y>cv.height){f.y=-5;f.x=Math.random()*cv.width}cx.beginPath();cx.arc(f.x,f.y,f.r,0,7);cx.fill()}}
+fx.clearRect(0,0,fw.width,fw.height);ps=ps.filter(p=>p.a>.02);for(const p of ps){p.x+=p.vx;p.y+=p.vy;p.vy+=.04;p.a*=.985;fx.fillStyle=`hsla(${p.h},90%,65%,${p.a})`;fx.fillRect(p.x,p.y,2.5,2.5)}})(0);
+function boom(){if(rm)return;let n=0;const iv=setInterval(()=>{const x=Math.random()*fw.width,y=Math.random()*fw.height*.5,h=35+Math.random()*30;for(let i=0;i<70;i++){const a=Math.random()*6.28,s=1+Math.random()*3.5;ps.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,a:1,h})}if(++n>8)clearInterval(iv)},350)}
+$('#fb').onclick=boom;
+/* défilement */
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('v')),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.width=scrollY/(h.scrollHeight-innerHeight)*100+'%';$('#top').classList.toggle('s',scrollY>600)},{passive:true});
+$('#top').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+render();
+</script></body></html>
